@@ -54,10 +54,11 @@ Points from public, dated evidence. Every point has a source. The main fact's UR
 
 **Constraints:** all three are kept: US, 50 to 500 employees, SOC 2 Type II stated by the company. One filter is added: the company sells mainly to banks or credit unions.
 
-**Offer:** still a free pilot on one past questionnaire, with two refinements:
+**Offer:** still a free pilot on one past questionnaire, with three refinements:
 
 1. **Ask for a questionnaire from a bank or credit union.** Those are the reviews the segment answers most often and are usually the longest, so the comparison shows the most work saved.
-2. **Sign an NDA, theirs or ours, before they send anything, and let them remove the bank's name.** A completed security questionnaire describes the company's controls. Asking a stranger to send one is the biggest barrier to saying yes. This changes the process only, not the product.
+2. **Sign an NDA, theirs or ours, before they send anything, and let them remove the bank's name.** A SOC 2 report and security policies describe the company's controls. Asking a stranger to accept them is the biggest barrier to saying yes. This changes the process only, not the product.
+3. **Draft without the approved answers.** The prospect shares the SOC 2 report and the policies they choose, and keeps the answers they approved. The comparison is then a fair test, not a copy of what the tool was given. In normal use, past questionnaires add to what it drafts from.
 
 No product features, customer results or outcomes are added.
 

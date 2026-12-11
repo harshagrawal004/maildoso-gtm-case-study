@@ -2,7 +2,7 @@
 
 ## Initial Hypothesis & Launch Readiness
 
-**Hypothesis:** security and technology owners at US software vendors selling to banks and credit unions will take a no-cost draft of a questionnaire they already answered, when the email asks how much of their last one another bank or credit union had already asked. It fails if A and B accounts give under 1% positive replies after 600 delivered first emails. The same test checks the scoring: A and B should beat C.
+**Hypothesis:** security and technology owners at US software vendors selling to banks and credit unions will take a no-cost draft of a questionnaire they already answered, when the email asks how much of the next bank or credit union questionnaire is actually new. It fails if A and B accounts give under 1% positive replies after 600 delivered first emails. The same test checks the scoring: A and B should beat C.
 
 **Ready before the first send:** client sign-off on the ICP, the four product claims, the NDA, and who drafts a pilot and by when. A list with every row verified, the client's customers, pipeline and competitors suppressed, and catch-all addresses held back. Mailboxes on lookalike domains, authenticated, with 14 days of warm-up and at most 15 sends a day each (Maildoso's published figures), tracking off, an opt-out in every email and replies to one inbox. CRM fields for persona, tier, signal and reply type.
 

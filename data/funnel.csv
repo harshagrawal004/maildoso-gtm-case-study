@@ -1,0 +1,53 @@
+company,domain,decision,reason,soc2_type2,employees_zoominfo,hq,trust_platform
+Bankjoy,bankjoy.com,keep,passes every rule,yes,60,"Royal Oak, Michigan, United States",
+Eltropy,eltropy.com,keep,passes every rule,yes,250,"Santa Clara, California, United States",
+Digital Align,digitalalign.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,17,"Nashua, New Hampshire, United States",
+Janusea,janusea.com,drop,"step 2, size: 13 employees (ZoomInfo), outside 50 to 500",yes,13,"Tomball, Texas, United States",
+Vergent LMS,vergentlms.com,keep,passes every rule,yes,100,"Ridgeland, Mississippi, United States",
+Fuse,fusefinance.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,48,"New York, New York, United States",
+Geear,geear.io,drop,"step 2, size: 14 employees (ZoomInfo), outside 50 to 500",yes,14,"Midlothian, Virginia, United States",
+KlariVis,klarivis.com,keep,passes every rule,yes,50,"Roanoke, Virginia, United States",
+2020 Analytics,2020analytics.com,drop,"step 1, SOC 2 Type II statement: homepage not readable by script (HTTP 200)",no,,,
+Saylent,saylent.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,,,
+Kinective,kinective.io,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,272,"Gilbert, Arizona, United States",
+Lumin Digital,lumindigital.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page); hand review: No readable SOC 2 Type II statement on its own pages (trust page renders by script)",no,365,"San Ramon, California, United States",TrustCloud
+Narmi,narmi.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,94,"New York, New York, United States",
+Agent IQ,agentiq.com,drop,"step 2, size: 36 employees (ZoomInfo), outside 50 to 500",yes,36,"Austin, Texas, United States",
+Posh,posh.ai,keep,passes every rule,yes,100,"Boston, Massachusetts, United States",SafeBase (Drata)
+Zest AI,zest.ai,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,200,"Burbank, California, United States",
+interface.ai,interface.ai,keep,passes every rule,yes,120,"Palo Alto, California, United States",SafeBase (Drata)
+Tyfone,tyfone.com,keep,passes every rule,yes,140,"Portland, Oregon, United States",
+Sandbox Banking,sandboxbanking.com,drop,"step 1, SOC 2 Type II statement: homepage not readable by script (HTTP 429)",no,29,"Cambridge, Massachusetts, United States",
+SavvyMoney,savvymoney.com,keep,passes every rule,yes,139,"Dublin, California, United States",SafeBase (Drata)
+Kasasa,kasasa.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,265,"Austin, Texas, United States",
+Nymbus,nymbus.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,327,"Jacksonville, Florida, United States",
+Finzly,finzly.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,303,"Charlotte, North Carolina, United States",
+Alacriti,alacriti.com,drop,"step 1, SOC 2 Type II statement: homepage not readable by script (HTTP 405)",no,498,"Bridgewater, New Jersey, United States",
+Treasury Prime,treasuryprime.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,97,"San Francisco, California, United States",Vanta
+Synctera,synctera.com,keep,passes every rule,yes,94,"Palo Alto, California, United States",Vanta
+Unit21,unit21.ai,drop,"step 4, segment rules: trust center on HyperComply, whose core product is questionnaire automation",yes,150,"San Francisco, California, United States",HyperComply
+Hummingbird,hummingbird.co,keep,passes every rule,yes,129,"San Francisco, California, United States",SafeBase (Drata)
+LoanPro,loanpro.io,keep,passes every rule,yes,184,"Farmington, Utah, United States",
+Amount,amount.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,,,
+Ocrolus,ocrolus.com,drop,"step 2, size: 1200 employees (ZoomInfo), outside 50 to 500",yes (page data),1200,"New York, New York, United States",SafeBase (Drata)
+Apiture,apiture.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page); hand review: Acquired by CSI in October 2025 (large parent); site states SOC 2 without the type",no,250,"Wilmington, North Carolina, United States",
+Allied Payment Network,alliedpayment.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,,,
+Baker Hill,bakerhill.com,keep,passes every rule,yes,145,"Carmel, Indiana, United States",
+Teslar Software,teslar.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,6,"Miami, Florida, United States",
+Larky,larky.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,21,"Ann Arbor, Michigan, United States",
+Canopy Servicing,canopyservicing.com,drop,"step 4, segment rules: Customers are mainly non-bank lenders; selling to banks is not shown on its own site",yes (page data),58,"Claymont, Delaware, United States",
+Sardine,sardine.ai,drop,"step 1, SOC 2 Type II statement: SOC 2 Type II appears only in a blog or resource article; read it to confirm it is the company's own statement; hand review: No readable SOC 2 Type II statement on its own pages (trust page renders by script; blog mention is a guide)",article-only,89,"Miami, Florida, United States",Vanta
+Alloy,alloy.com,keep,passes every rule,yes,250,"New York, New York, United States",Vanta
+Glia,glia.com,keep,passes every rule,yes,329,"New York, New York, United States",
+MX,mx.com,drop,"step 2, size: 753 employees (ZoomInfo), outside 50 to 500",yes,753,"Lehi, Utah, United States",
+Scienaptic AI,scienaptic.ai,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,158,"New York, New York, United States",
+Inscribe,inscribe.ai,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,44,"San Francisco, California, United States",Vanta
+Prelim,prelim.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,22,"San Francisco, California, United States",Vanta
+Cotribute,cotribute.com,drop,"step 2, size: 19 employees (ZoomInfo), outside 50 to 500",yes,19,,Vanta
+Engageware,engageware.com,keep,passes every rule,yes,100,"Tewksbury, Massachusetts, United States",SafeBase (Drata)
+Origence,origence.com,drop,"step 2, size: 652 employees (ZoomInfo), outside 50 to 500",yes,652,"Irvine, California, United States",
+CU Answers,cuanswers.com,drop,"step 1, SOC 2 Type II statement: homepage not readable by script (HTTP 503)",no,298,"Grand Rapids, Michigan, United States",
+Upstart,upstart.com,drop,"step 1, SOC 2 Type II statement: homepage not readable by script (HTTP 403)",no,1405,"San Mateo, California, United States",
+Q2,q2.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page)",no,2548,"Austin, Texas, United States",
+DefenseStorm,defensestorm.com,drop,"step 1, SOC 2 Type II statement: no SOC 2 Type II statement found on pages read (may be on a script-rendered trust page); hand review: Sells security and compliance software to banks (on the reviewing side)",no,100,"Alpharetta, Georgia, United States",
+Abrigo,abrigo.com,drop,"step 1, SOC 2 Type II statement: homepage not readable by script (HTTP 502)",no,613,"Raleigh, North Carolina, United States",

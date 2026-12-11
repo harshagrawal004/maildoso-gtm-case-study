@@ -1,0 +1,2 @@
+# Optional: only for the .xlsx copies of the tables. Everything else is the Python standard library.
+openpyxl>=3.1

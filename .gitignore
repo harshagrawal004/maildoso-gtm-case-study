@@ -1,0 +1,5 @@
+data/pages/
+data/jobs/
+__pycache__/
+*.pyc
+.DS_Store
